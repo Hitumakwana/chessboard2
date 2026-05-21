@@ -1,0 +1,28 @@
+ .box{
+            height: 50px;
+            width: 50px;
+            border: 1px solid black;
+            float: left;
+            
+        }
+        .down{
+            clear: both;
+        }
+        .b1{
+            background-color: white;
+        }
+        .b2{
+            background-color: gray;
+        }
+        .fa-solid{
+            font-size: 30px;
+            padding: 12px;
+        }
+        .fa-regular{
+            font-size: 30px;
+            padding: 12px;
+        }
+
+        *{
+            box-sizing: border-box;
+        }
